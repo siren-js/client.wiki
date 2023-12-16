@@ -81,6 +81,8 @@ classDiagram
   }
 -->
 
+## Example
+
 Let’s take a look at how we use this model to build [the example entity from the Siren specification](https://github.com/kevinswiber/siren#example):
 
 ```tsx
