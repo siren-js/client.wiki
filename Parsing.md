@@ -26,4 +26,4 @@ const response = await fetch('http://api.x.io/orders/42');
 const alsoTheOrderEntity = await parse(response);
 ```
 
-As a Siren API client, you’ll primarily be using this approach to parsing after following a link or submitting an action.
+As a Siren API client, you’ll primarily be using this approach to parsing after [following](https://github.com/siren-js/client/wiki/Following) a link or submitting an action.
