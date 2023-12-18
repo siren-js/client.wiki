@@ -162,7 +162,7 @@ orderEntity.actions = [addItemAction];
 orderEntity.links = [selfLink, previousLink, nextLink];
 ```
 
-Pretty ugly, right? Luckily clients don’t need to build entities this way. Instead they receive an entity from a server, which is where parsing comes into play.
+Pretty ugly, right? Luckily clients don’t need to build entities this way. Instead they receive an entity from a server, which is where [parsing](https://github.com/siren-js/client/wiki/Parsing) comes into play.
 
 ## Lookup Methods
 
