@@ -19,7 +19,7 @@ const obj = JSON.parse(siren);
 const theSameOrderEntity = await parse(obj);
 ```
 
-We can even parse a `Response` object with Siren content:
+We can even parse a [`Response`](https://developer.mozilla.org/en-US/docs/Web/API/Response) object with Siren content:
 
 ```ts
 const response = await fetch('http://api.x.io/orders/42');
