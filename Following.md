@@ -19,7 +19,7 @@ response = await follow(url);
 And probably the most useful is when the target is a `Link` or `EmbeddedLink` object.
 
 ```ts
-response = await follow(customerLink);
+response = await follow(customerLink); // customerLink is from the Modeling page 👉
 ```
 
 We can easily combine this with the `parse` function (see [Parsing](https://github.com/siren-js/client/wiki/Parsing)).
