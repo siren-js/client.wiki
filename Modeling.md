@@ -1,6 +1,6 @@
-This page demonstrates the core data model for Siren.
+The data model is implemented using classes, each representing an element defined in [the specification](https://github.com/kevinswiber/siren).
 
-![Siren.js Client Model](https://github.com/siren-js/client/assets/17882787/14a0f5ab-ca8d-4959-a1a9-2a585e57dc73)
+![Siren.js Client Model](https://github.com/siren-js/client/assets/17882787/dc0835b8-e2c0-4ca7-a7d9-c011239546d8)
 
 <!-- above image generated @ https://mermaid.live with the following code:
 ---
@@ -56,7 +56,7 @@ classDiagram
     href: string
     rel: string[]
     title: string | undefined
-    type?: string
+    type: string | undefined
     accept(visitor: SirenElementVisitor) Promise<void>
   }
 
