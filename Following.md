@@ -28,17 +28,22 @@ We can easily combine this with the `parse` function (see [Parsing](https://gith
 const customerEntity = await follow(customerLink).then(parse);
 ```
 
-The `follow` function also supports a couple options in the second argument. We can provide a `baseUrl` in case the target URI is relative.
+## Options
+
+The `follow` function also supports a couple options in the second argument.
+
+We can provide a `baseUrl` in case the target URI is relative.
 
 ```ts
-const baseUrl = 'http://api.example.io';
-response = await follow('/home', { baseUrl });
+response = await follow('/orders', {
+  baseUrl: 'http://api.example.io'
+});
 ```
 
 The `requestInit` option allows us to customize the internal call to `fetch`.
 
 ```ts
-response = await follow(baseUrl, {
+response = await follow('http://api.example.io', {
   requestInit: {
     headers: {
       'Api-Key': 'abcdefghijklmnopqrstuvwxyz'
