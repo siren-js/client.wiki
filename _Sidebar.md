@@ -1,4 +1,7 @@
 * [Modeling](https://github.com/siren-js/client/wiki/Modeling)
 * [Parsing](https://github.com/siren-js/client/wiki/Parsing)
 * [Following](https://github.com/siren-js/client/wiki/Following)
+* [Submitting](https://github.com/siren-js/client/wiki/Submitting)
 * [Resolving](https://github.com/siren-js/client/wiki/Resolving)
+* [Traversing](https://github.com/siren-js/client/wiki/Traversing)
+* [Crawling](https://github.com/siren-js/client/wiki/Crawling)
