@@ -1,1 +1,1 @@
-TODO
+TODO: discuss [`submit`](https://siren-js.github.io/client/functions/submit.html) and [`ActionFiller`](https://siren-js.github.io/client/classes/ActionFiller.html)
