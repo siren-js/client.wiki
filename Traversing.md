@@ -1,1 +1,1 @@
-TODO
+TODO: discuss [`SirenElement`](https://siren-js.github.io/client/interfaces/SirenElement.html) and [`SirenElementVisitor`](https://siren-js.github.io/client/interfaces/SirenElementVisitor.html)
