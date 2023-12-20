@@ -1,4 +1,4 @@
-A requirement for any API client is parsing content from a server response. For a Siren client, we can use the `parse` function to transform content to an instance of an `Entity`.
+A requirement for any API client is parsing content from a server response. For a Siren client, we can use the [`parse`](https://siren-js.github.io/client/functions/parse.html) function to transform content to an instance of an `Entity`.
 
 We can use it to parse JSON text:
 
@@ -26,4 +26,4 @@ const response = await fetch('http://api.x.io/orders/42');
 const alsoTheOrderEntity = await parse(response);
 ```
 
-As a Siren API client, you’ll primarily be using this approach to parsing after [following](https://github.com/siren-js/client/wiki/Following) a link or submitting an action.
+As a Siren API client, you’ll primarily be using this approach to parsing after [following](https://github.com/siren-js/client/wiki/Following) a link or [submitting](https://github.com/siren-js/client/wiki/Submitting) an action.
