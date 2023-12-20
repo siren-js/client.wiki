@@ -186,8 +186,6 @@ addItemAction.getField('description');
 //=> returns undefined
 ```
 
-<!--
 ## Accepting a Visitor
 
-Each model class defines an `accept` method, which accepts a `SirenElementVisitor`. Check out Visiting for usage details.
--->
+Each model class implements the [`SirenElement`](https://siren-js.github.io/client/interfaces/SirenElement.html) interface, meaning any element can accept a [`SirenElementVisitor`](https://siren-js.github.io/client/interfaces/SirenElementVisitor.html). Check out [Traversing](https://github.com/siren-js/client/wiki/Traversing) for more details.
