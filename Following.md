@@ -37,7 +37,7 @@ response = await follow('/orders', {
 });
 ```
 
-## HTTP Configuration
+## Configuring Fetch
 
 Use the `requestInit` option to specify the [options](https://developer.mozilla.org/en-US/docs/Web/API/fetch#options) for the call to `fetch`.
 
