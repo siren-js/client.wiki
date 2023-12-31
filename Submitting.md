@@ -10,13 +10,13 @@ quantityField.value = 10;
 let response = await submit(addItemAction);
 ```
 
-If you can safely assume the server only responds with Siren content, you can easily combine `submit` with [`parse`](https://siren-js.github.io/client/functions/parse.html) (see [Parsing](https://github.com/siren-js/client/wiki/3.-Parsing)).
+If you can safely assume the server only responds with Siren content, you can easily combine `submit` with [`parse`](https://siren-js.github.io/client/functions/parse.html) (see [Parsing](https://github.com/siren-js/client/wiki/Parsing)).
 
 ```ts
 const entity = await submit(addItemAction).then(parse);
 ```
 
-Instead of manually populating fields as shown above, you can use the [`ActionFiller`](https://siren-js.github.io/client/classes/ActionFiller.html) [visitor](https://github.com/siren-js/client/wiki/7.-Traversing).
+Instead of manually populating fields as shown above, you can use the [`ActionFiller`](https://siren-js.github.io/client/classes/ActionFiller.html) [visitor](https://github.com/siren-js/client/wiki/Traversing).
 
 ```tsx
 const addItemData = new ActionFiller({
