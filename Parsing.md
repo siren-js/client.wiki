@@ -19,7 +19,7 @@ const obj = JSON.parse(siren);
 const theSameOrderEntity = await parse(obj);
 ```
 
-You can even parse a [`Response`](https://developer.mozilla.org/en-US/docs/Web/API/Response) object (e.g., after [following](https://github.com/siren-js/client/wiki/4.-Following) a link or [submitting](https://github.com/siren-js/client/wiki/5.-Submitting) an action):
+You can even parse a [`Response`](https://developer.mozilla.org/en-US/docs/Web/API/Response) object (e.g., after [following](https://github.com/siren-js/client/wiki/Following) a link or [submitting](https://github.com/siren-js/client/wiki/Submitting) an action):
 
 
 ```ts
